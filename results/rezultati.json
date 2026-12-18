@@ -1,0 +1,80 @@
+{
+  "merijumu_skaits": 36,
+  "atrumu_skaits": 9,
+  "atrums_min": 30.0,
+  "atrums_max": 110.0,
+  "aizdomigas_rindas": 7,
+  "aizdomigas_atlikusas": 7,
+  "izslegtas_rindas": 0,
+  "parametri": {
+    "gads": 2000.0,
+    "masa_ar_pasazieriem": 1500.0,
+    "Cd": 0.29,
+    "A": 2.0,
+    "Crr": 0.011,
+    "eta": 0.25,
+    "P0": 8000.0,
+    "gaisa_blivums": 1.25,
+    "degvielas_cena": 1.65
+  },
+  "pielagosana": {
+    "a": 137.19784791710637,
+    "b": 2.702337853237303,
+    "c": 0.00036532575454348504,
+    "a_err": 3.068529759139633,
+    "b_err": 0.09157551592148983,
+    "c_err": 8.523362979383104e-06,
+    "CdA_efektivais_m2": 0.6060315876970965,
+    "Crr_efektivais": 0.014691609123954077,
+    "P0_efektiva_W": 12195.364259298343,
+    "R2": 0.9822293022584958,
+    "RMSE": 0.08697636059562272
+  },
+  "teorija": {
+    "nobide_min": 16.6562580259636,
+    "nobide_max": 43.31256801525234,
+    "nobide_vid": 29.021605185332945
+  },
+  "v_opt": 57.263647171976515,
+  "v_analit": 57.26364708314626,
+  "q_min": 6.296184601713603,
+  "v_opt_teor": 50.48935542039391,
+  "diapazons": {
+    "no": 48.3,
+    "lidz": 67.30000000000001,
+    "pielaide": 0.1
+  },
+  "sadalijums": {
+    "50": {
+      "Iekšējie zudumi a/v": 2.7439569583421273,
+      "Rites pretestība b": 2.702337853237303,
+      "Gaisa pretestība c·v²": 0.9133143863587126
+    },
+    "90": {
+      "Iekšējie zudumi a/v": 1.524420532412293,
+      "Rites pretestība b": 2.702337853237303,
+      "Gaisa pretestība c·v²": 2.9591386118022287
+    }
+  },
+  "izmaksas": {
+    "marsruts": "Rīga–Liepāja",
+    "attalums_km": 220,
+    "v_lenais": 80,
+    "v_atrais": 90,
+    "starpiba_eur": 1.562719414705768,
+    "starpiba_min": 18.33333333333332,
+    "eur_par_stundu": 5.114354448127971
+  },
+  "rokas": {
+    "v_kmh": 90,
+    "v_ms": 25.0,
+    "F_a": 226.5625,
+    "F_r": 161.865,
+    "P_pret_kW": 9.7106875,
+    "Q_pretestiba": 4.85534375,
+    "Q_tukšgaita": 1.0,
+    "Q_kopa": 5.85534375,
+    "Q_python": 5.85534375
+  },
+  "vejs_mediana": 0.1805642633228866
+}
